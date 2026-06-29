@@ -6,6 +6,7 @@ from aiogram.filters import Command
 from aiohttp import web
 import asyncio
 
+# Sizning haqiqiy bot tokeningiz joylashtirildi va ortiqcha qavslar olib tashlandi
 TOKEN = os.environ.get("BOT_TOKEN", "8203003241:AAF-F2NbjFHKO466sJBwS3m4MhyF_Pj2iPo")
 
 bot = Bot(token=TOKEN)
