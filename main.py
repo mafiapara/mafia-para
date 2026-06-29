@@ -6,7 +6,7 @@ from aiogram.filters import Command
 from aiohttp import web
 import asyncio
 
-TOKEN = os.environ.get("BOT_TOKEN", "7718043689:AAEvXvV-MvFmFf-j-wQ5YI26ObeYI5X9f4c") # O'zingizning tokeningiz turibdi
+TOKEN = os.environ.get("BOT_TOKEN", "8203003241:AAF-F2NbjFHKO466sJBwS3m4MhyF_Pj2iPo")
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
